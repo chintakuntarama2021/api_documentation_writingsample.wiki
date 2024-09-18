@@ -2,7 +2,7 @@
 ***
 Products deal with the information related to all types of Products and Services offered on the Tenant Level. It is configured to create and modify Products/Services based on the category. The product can have multiple packs based on the business requirements. 
 
-Open image-20230531-045300.png
+![]("C:\Users\rama.c\Desktop\New folder (2)\Products1.png")
 
 
 ***
