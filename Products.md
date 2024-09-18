@@ -39,7 +39,8 @@ This helps to search for a particular product based on the Product/Plan Name.
 
 Enter the Product/Plan Name in the search box.
 
-Open image-20230510-065911.png
+<img width="144" alt="Products3" src="https://github.com/user-attachments/assets/306f051e-0c66-4be7-8b04-eafa03a33cd6">
+
 
 Search box
   2. After entering the details, click enter to display all the relevant products on the products listing screen.
@@ -47,7 +48,8 @@ Search box
 ### How to Filter Products?
 It helps you to filter out the products according to the specifications. click on :Filter_option: icon and the below filter window will be displayed
 
-Open image-20230531-043640.png
+<img width="175" alt="Products4" src="https://github.com/user-attachments/assets/151a9e8f-3c07-4242-9f52-f14ab77ed040">
+
 
 Filter Menu
  
@@ -71,8 +73,10 @@ After selecting the desired search, click the Apply button and the relevant prod
 
 ***
 Creating Drop-down Functionality:
-Open image-20240502-050120.png
-image-20240502-050120.png
+
+<img width="175" alt="Products4" src="https://github.com/user-attachments/assets/91ebf2e8-bdf4-444e-8b90-8e248161825e">
+<img width="98" alt="Products5" src="https://github.com/user-attachments/assets/3c18059f-bc13-4afe-bedc-af548bfb0059">
+
 
 ***
 ### Create Product?
