@@ -8,7 +8,7 @@ The Services menu has four sections:
 
 [Products](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Products)
 
-[SMS Discovery ](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83853467)
+[SMS Discovery ](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Discovery)
 
 [SMS Delivery](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83230858)
 
