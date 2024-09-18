@@ -10,7 +10,7 @@ The Services menu has four sections:
 
 [SMS Discovery ](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Discovery)
 
-[SMS Delivery](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83230858)
+[SMS Delivery](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Delivery)
 
 [Campaigns](https://digitral.atlassian.net/wiki/spaces/TLD/pages/111247425)
 
