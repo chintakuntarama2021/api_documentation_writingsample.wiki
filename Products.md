@@ -9,6 +9,10 @@ Products deal with the information related to all types of Products and Services
 ## Services Menu
 When you click on the Products, it will redirect to the Products and [Bundles ](https://digitral.atlassian.net/wiki/spaces/TLD/pages/117178369)selection. When you select Products, the below screen will appear which displays all the products added with their state labeled with a ribbon on the products card.
 
+<img width="887" alt="Products2" src="https://github.com/user-attachments/assets/fc529cc6-3d22-4a52-9f66-9dfd70a8665a">
+
+
+
 Open image-20240424-092618.png
 image-20240424-092618.png
 Open image-20240424-092657.png
