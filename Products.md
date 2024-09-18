@@ -3,6 +3,8 @@
 Products deal with the information related to all types of Products and Services offered on the Tenant Level. It is configured to create and modify Products/Services based on the category. The product can have multiple packs based on the business requirements. 
 
 <img width="301" alt="Products1" src="https://github.com/user-attachments/assets/e9f338f1-6472-45bb-8c4d-1bcee58b9a0b">
+
+
 ***
 ## Services Menu
 When you click on the Products, it will redirect to the Products and [Bundles ](https://digitral.atlassian.net/wiki/spaces/TLD/pages/117178369)selection. When you select Products, the below screen will appear which displays all the products added with their state labeled with a ribbon on the products card.
