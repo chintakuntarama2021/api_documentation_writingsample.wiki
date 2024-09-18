@@ -28,8 +28,6 @@ Open image-20230523-071503.png
 
  
 
-                                                                  Create SMS Discovery
-
 4. Select the appropriate Event Code for the specific product. 
 
 Event Codes: Dropdown for the type of event to be selected.
