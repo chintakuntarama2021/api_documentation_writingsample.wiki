@@ -1,4 +1,4 @@
-Tenant Level Configurations are handled by the Superadmin who provides access to different categories of Tenant users. The level of accessibility concerning the functionality/services offered by Dimensions Platform decides the category of the Tenant user.
+
 
 Tenants are the clients who utilize the Dimensions Platform for their organizational needs. The client account created by the Internal Users of Digitral falls under the Tenants' category. All the features are appended, extended, or deactivated based on the requirements of the client criteria as per the client’s business requirements from time to time.
 
@@ -8,7 +8,7 @@ Based on the access permissions, every category of user has a different view of 
 
 [Categories](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83427409): Depending on the functionality, the services are divided into various categories
 
-[Products](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83230774): Products deal with the information related to all types of Products and Services offered on the Tenant Level.
+[Products](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83230774):  Products deal with the information related to all types of Products and Services offered on the Tenant Level.
 
 [SMS Discovery](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83853467): The SMS Discovery interface allows one to view and create events for a particular product
 
@@ -29,3 +29,4 @@ Based on the access permissions, every category of user has a different view of 
 [Logs:](https://digitral.atlassian.net/wiki/spaces/TLD/pages/85557249) Logs are records of events or actions that occur within a system or application. They are used to track and monitor system activity, diagnose errors and issues, and identify security threats/breaches.
 
 [Developer Tools:](https://digitral.atlassian.net/wiki/spaces/TLD/pages/102793302) It helps the tenants view and manage necessary testing and API settings in the dimensions platform.
+***
