@@ -4,7 +4,7 @@ In the Services menu for the Tenant level UI where you log in as a Tenant Admin,
 Services Menu
 The Services menu has four sections:
 
-[Categories](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83427409)
+[Categories](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Categories)
 
 [Products](https://digitral.atlassian.net/wiki/spaces/TLD/pages/83230774)
 
