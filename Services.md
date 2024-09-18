@@ -4,14 +4,26 @@ In the Services menu for the Tenant level UI where you log in as a Tenant Admin,
 Services Menu
 The Services menu has four sections:
 
-[Categories](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Categories)
+> [Categories]
+***
+(https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Categories)
 
-[Products](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Products)
+> [Products]
+***
+(https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/Products)
 
-[SMS Discovery ](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Discovery)
+> [SMS Discovery ]
+***
+(https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Discovery)
 
-[SMS Delivery](https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Delivery)
+> [SMS Delivery]
+***
+(https://github.com/chintakuntarama2021/api_documentation_writingsample/wiki/SMS-Delivery)
 
-[Campaigns](https://digitral.atlassian.net/wiki/spaces/TLD/pages/111247425)
+> [Campaigns]
+***
+(https://digitral.atlassian.net/wiki/spaces/TLD/pages/111247425)
 
-[Addons](https://digitral.atlassian.net/wiki/spaces/TLD/pages/139591682)
+> [Addons]
+***
+(https://digitral.atlassian.net/wiki/spaces/TLD/pages/139591682)> 
