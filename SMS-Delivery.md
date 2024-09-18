@@ -1,3 +1,4 @@
+SMS Delivery
 In the Tenant Level configuration, the SMS Delivery interface allows one to view and configure the Sender ID for a subscribed Product with all the required details. This delivery information is provided to the subscribers.  It facilitates the purchase of the product on multiple digital & telco channels (like web, app, etc..)
 
 The Home screen for SMS Delivery is shown below.
